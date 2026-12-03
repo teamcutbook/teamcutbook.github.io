@@ -3895,7 +3895,7 @@ function initLabsShowcaseCarousel() {
 }
 
 /* --------------------------------------------------------------------------
-   Multi-Language Translation Engine (Bengali, English, Hindi)
+   Multi-Language Translation Engine (10 Global Languages)
    -------------------------------------------------------------------------- */
 function initLanguageSwitcher() {
   const langToggleBtn = document.getElementById('langToggleBtn');
@@ -3905,11 +3905,18 @@ function initLanguageSwitcher() {
   const mobilePills = document.querySelectorAll('.mobile-lang-pill');
   const footerButtons = document.querySelectorAll('.footer-lang-btn');
 
+  const supportedLangs = ['bn', 'en', 'hi', 'ur', 'ar', 'ms', 'id', 'tr', 'es', 'fr'];
   const langMetadata = {
     bn: { name: 'বাংলা', flag: '🇧🇩', iso: 'BN' },
     en: { name: 'English', flag: '🇺🇸', iso: 'EN' },
     hi: { name: 'हिन्दी', flag: '🇮🇳', iso: 'HI' },
-    ar: { name: 'العربية', flag: '🇦🇪', iso: 'AR' }
+    ur: { name: 'اردو', flag: '🇵🇰', iso: 'UR' },
+    ar: { name: 'العربية', flag: '🇦🇪', iso: 'AR' },
+    ms: { name: 'Melayu', flag: '🇲🇾', iso: 'MS' },
+    id: { name: 'Indonesia', flag: '🇮🇩', iso: 'ID' },
+    tr: { name: 'Türkçe', flag: '🇹🇷', iso: 'TR' },
+    es: { name: 'Español', flag: '🇪🇸', iso: 'ES' },
+    fr: { name: 'Français', flag: '🇫🇷', iso: 'FR' }
   };
 
   // Helper to read cookie
@@ -3923,14 +3930,12 @@ function initLanguageSwitcher() {
   // Detect current language
   function getCurrentLanguage() {
     const stored = localStorage.getItem('cutbook_language');
-    if (stored && ['bn', 'en', 'hi', 'ar'].includes(stored)) return stored;
+    if (stored && supportedLangs.includes(stored)) return stored;
 
     const googCookie = getCookie('googtrans');
     if (googCookie) {
-      if (googCookie.includes('/ar')) return 'ar';
-      if (googCookie.includes('/en')) return 'en';
-      if (googCookie.includes('/hi')) return 'hi';
-      if (googCookie.includes('/bn')) return 'bn';
+      const matched = supportedLangs.find(code => googCookie.endsWith(`/${code}`));
+      if (matched) return matched;
     }
     return 'bn';
   }
@@ -3979,7 +3984,7 @@ function initLanguageSwitcher() {
   }
 
   function setLanguage(lang) {
-    if (!['bn', 'en', 'hi', 'ar'].includes(lang)) return;
+    if (!supportedLangs.includes(lang)) return;
 
     updateUiState(lang);
     localStorage.setItem('cutbook_language', lang);
@@ -4076,7 +4081,7 @@ function initLanguageSwitcher() {
     if (window.google && window.google.translate) {
       new window.google.translate.TranslateElement({
         pageLanguage: 'bn',
-        includedLanguages: 'bn,en,hi,ar',
+        includedLanguages: 'bn,en,hi,ur,ar,ms,id,tr,es,fr',
         autoDisplay: false
       }, 'google_translate_element');
     }

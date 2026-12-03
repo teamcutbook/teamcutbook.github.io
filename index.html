@@ -213,7 +213,7 @@
               <polyline points="6 9 12 15 18 9"></polyline>
             </svg>
           </button>
-          <div class="lang-dropdown-menu" id="langDropdownMenu">
+          <div class="lang-dropdown-menu" id="langDropdownMenu" style="max-height: 320px; overflow-y: auto;">
             <button type="button" class="lang-option-btn active" data-lang="bn">
               <span class="lang-flag">🇧🇩</span>
               <span class="lang-label">বাংলা</span>
@@ -229,10 +229,40 @@
               <span class="lang-label">हिन्दी</span>
               <span class="lang-iso">HI</span>
             </button>
+            <button type="button" class="lang-option-btn" data-lang="ur">
+              <span class="lang-flag">🇵🇰</span>
+              <span class="lang-label">اردو</span>
+              <span class="lang-iso">UR</span>
+            </button>
             <button type="button" class="lang-option-btn" data-lang="ar">
               <span class="lang-flag">🇦🇪</span>
               <span class="lang-label">العربية</span>
               <span class="lang-iso">AR</span>
+            </button>
+            <button type="button" class="lang-option-btn" data-lang="ms">
+              <span class="lang-flag">🇲🇾</span>
+              <span class="lang-label">Melayu</span>
+              <span class="lang-iso">MS</span>
+            </button>
+            <button type="button" class="lang-option-btn" data-lang="id">
+              <span class="lang-flag">🇮🇩</span>
+              <span class="lang-label">Indonesia</span>
+              <span class="lang-iso">ID</span>
+            </button>
+            <button type="button" class="lang-option-btn" data-lang="tr">
+              <span class="lang-flag">🇹🇷</span>
+              <span class="lang-label">Türkçe</span>
+              <span class="lang-iso">TR</span>
+            </button>
+            <button type="button" class="lang-option-btn" data-lang="es">
+              <span class="lang-flag">🇪🇸</span>
+              <span class="lang-label">Español</span>
+              <span class="lang-iso">ES</span>
+            </button>
+            <button type="button" class="lang-option-btn" data-lang="fr">
+              <span class="lang-flag">🇫🇷</span>
+              <span class="lang-label">Français</span>
+              <span class="lang-iso">FR</span>
             </button>
           </div>
         </div>
@@ -279,7 +309,7 @@
         </svg>
         <span>ভাষা / Language</span>
       </div>
-      <div class="mobile-lang-pills">
+      <div class="mobile-lang-pills" style="flex-wrap: wrap;">
         <button type="button" class="mobile-lang-pill active" data-lang="bn">
           <span class="lang-flag">🇧🇩</span> বাংলা
         </button>
@@ -289,8 +319,26 @@
         <button type="button" class="mobile-lang-pill" data-lang="hi">
           <span class="lang-flag">🇮🇳</span> हिन्दी
         </button>
+        <button type="button" class="mobile-lang-pill" data-lang="ur">
+          <span class="lang-flag">🇵🇰</span> اردو
+        </button>
         <button type="button" class="mobile-lang-pill" data-lang="ar">
           <span class="lang-flag">🇦🇪</span> العربية
+        </button>
+        <button type="button" class="mobile-lang-pill" data-lang="ms">
+          <span class="lang-flag">🇲🇾</span> Melayu
+        </button>
+        <button type="button" class="mobile-lang-pill" data-lang="id">
+          <span class="lang-flag">🇮🇩</span> Indonesia
+        </button>
+        <button type="button" class="mobile-lang-pill" data-lang="tr">
+          <span class="lang-flag">🇹🇷</span> Türkçe
+        </button>
+        <button type="button" class="mobile-lang-pill" data-lang="es">
+          <span class="lang-flag">🇪🇸</span> Español
+        </button>
+        <button type="button" class="mobile-lang-pill" data-lang="fr">
+          <span class="lang-flag">🇫🇷</span> Français
         </button>
       </div>
     </div>
@@ -302,14 +350,14 @@
       <a href="#tutorials" class="mobile-nav-link">ভিডিও গাইড</a>
       <a href="#pricing" class="mobile-nav-link">চার্জ ও কয়েন</a>
       <a href="#faq" class="mobile-nav-link">প্রশ্নোত্তর</a>
-      <a href="https://cutbookapp.web.app/" target="_blank" rel="noopener noreferrer" class="mobile-nav-link" style="color: #005038; font-weight: 750; display: flex; align-items: center; justify-content: space-between;">
+      <a href="https://cutbook.bd/login" class="mobile-nav-link" style="color: #005038; font-weight: 750; display: flex; align-items: center; justify-content: space-between;">
         <span>ওয়েব অ্যাপ (Web App)</span>
         <span style="font-size: 0.78rem; font-weight: 800; background: #E6F9F1; color: #005038; border: 1px solid #A7F3D0; padding: 3px 9px; border-radius: 999px;">সরাসরি লগইন ↗</span>
       </a>
     </div>
     <div class="mobile-drawer-footer">
       <div style="display: flex; flex-direction: column; gap: 8px;">
-        <a href="https://cutbookapp.web.app/" target="_blank" rel="noopener noreferrer" class="btn btn-webapp-mobile" style="width: 100%; justify-content: center; gap: 8px; background: #0F172A; color: #FFFFFF; font-weight: 750; border-radius: 12px; padding: 12px 16px; display: inline-flex; align-items: center; text-decoration: none; box-shadow: 0 4px 12px rgba(15, 23, 42, 0.25);">
+        <a href="https://cutbook.bd/login" class="btn btn-webapp-mobile" style="width: 100%; justify-content: center; gap: 8px; background: #0F172A; color: #FFFFFF; font-weight: 750; border-radius: 12px; padding: 12px 16px; display: inline-flex; align-items: center; text-decoration: none; box-shadow: 0 4px 12px rgba(15, 23, 42, 0.25);">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
             <line x1="8" y1="21" x2="16" y2="21"></line>
@@ -357,7 +405,7 @@
       <div class="hero-content reveal-on-scroll">
         <div class="hero-pill-badge">
           <span class="hero-pill-dot"></span>
-          <span>সেলুন, পার্লার ও স্পা-এর সম্পূর্ণ ডিজিটাল প্ল্যাটফর্ম</span>
+          <span>গ্লোবাল সেলুন, পার্লার ও স্পা অপারেটিং সিস্টেম</span>
         </div>
 
         <h1 class="hero-headline">
@@ -366,7 +414,7 @@
         </h1>
 
         <p class="hero-subheadline">
-          একাধিক শাখার মোট হিসাব, কারিগরদের কমিশন ও হাজিরা, কাস্টমার CRM, প্রোডাক্ট স্টক, নিরাপদ টিম মেসেঞ্জার এবং <strong>cutbook.bd</strong> অনলাইন বুকিং ও AI—সবকিছু পরিচালনা করুন এক অ্যাপ ও ওয়েব ড্যাশবোর্ড থেকে।
+          মাল্টি-ব্রাঞ্চ হিসাব, স্টাফ কমিশন ও হাজিরা, কাস্টমার CRM, প্রোডাক্ট স্টক, নিরাপদ টিম মেসেঞ্জার এবং <strong>cutbook.bd</strong> অনলাইন বুকিং ও AI—সবকিছু এক অ্যাপ ও ওয়েব ড্যাশবোর্ডে।
         </p>
 
         <div class="hero-cta-group">
@@ -423,18 +471,18 @@
         <!-- Awards & Trust Badges Row -->
         <div class="hero-awards-wrap">
           <div class="hero-awards-title">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="8" r="7"></circle><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline></svg>
-            বাংলাদেশের সেলুন, পার্লার ও বারবার শপের জন্য তৈরি
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+            বিশ্বজুড়ে সেলুন, পার্লার ও বারবার শপের জন্য • ১০+ ভাষা ও মাল্টি-কারেন্সি
           </div>
           <div class="hero-awards-badges">
             <div class="award-badge-card">
-              <span>⚡ মোবাইল হারালেও হিসাব হারাবে না</span>
+              <span>🌍 মাল্টি-ব্রাঞ্চ ও মাল্টি-দেশ সাপোর্ট</span>
             </div>
             <div class="award-badge-card">
-              <span>🔒 শতভাগ নিরাপদ ও নির্ভুল হিসাব</span>
+              <span>☁️ মোবাইল ও ওয়েবে রিয়েল-টাইম ক্লাউড সিঙ্ক</span>
             </div>
             <div class="award-badge-card">
-              <span>📱 যেকোনো সাধারণ মোবাইলে চলে</span>
+              <span>✨ ২৪/৭ অনলাইন বুকিং ও কাটবুক AI</span>
             </div>
           </div>
         </div>
@@ -828,7 +876,19 @@
         <span class="category-pill">✂️ হেয়ার ও হেয়ার স্টাইলিং</span>
         <span class="category-pill">🧖 স্পা ও গ্রুমিং সেলুন</span>
         <span class="category-pill">💅 বিউটি পার্লার ও নেইল আর্ট</span>
-        <span class="category-pill">🏢 চেইন ও শাখা সেলুন</span>
+        <span class="category-pill">🏢 চেইন ও মাল্টি-ব্রাঞ্চ</span>
+      </div>
+      <!-- Supported Countries & Currencies -->
+      <div class="trust-categories-bar reveal-on-scroll" style="padding-top: 12px; border-top: 1px dashed rgba(148,163,184,0.28); margin-top: 12px;">
+        <span class="category-pill">🇧🇩 Bangladesh (৳)</span>
+        <span class="category-pill">🇮🇳 India (₹)</span>
+        <span class="category-pill">🇦🇪 UAE (AED)</span>
+        <span class="category-pill">🇸🇦 Saudi Arabia (SAR)</span>
+        <span class="category-pill">🇵🇰 Pakistan (PKR)</span>
+        <span class="category-pill">🇲🇾 Malaysia (MYR)</span>
+        <span class="category-pill">🇬🇧 UK (£)</span>
+        <span class="category-pill">🇺🇸 USA ($)</span>
+        <span class="category-pill">🌍 Global Multi-Currency</span>
       </div>
     </div>
   </section>
@@ -4695,11 +4755,17 @@
         <div class="footer-bottom-actions notranslate">
           <div class="footer-lang-selector" id="footerLangSelector">
             <span class="footer-lang-label">🌐 ভাষা / Language:</span>
-            <div class="footer-lang-buttons">
+            <div class="footer-lang-buttons" style="flex-wrap: wrap;">
               <button type="button" class="footer-lang-btn active" data-lang="bn">বাংলা</button>
               <button type="button" class="footer-lang-btn" data-lang="en">English</button>
               <button type="button" class="footer-lang-btn" data-lang="hi">हिन्दी</button>
+              <button type="button" class="footer-lang-btn" data-lang="ur">اردو</button>
               <button type="button" class="footer-lang-btn" data-lang="ar">العربية</button>
+              <button type="button" class="footer-lang-btn" data-lang="ms">Melayu</button>
+              <button type="button" class="footer-lang-btn" data-lang="id">Indonesia</button>
+              <button type="button" class="footer-lang-btn" data-lang="tr">Türkçe</button>
+              <button type="button" class="footer-lang-btn" data-lang="es">Español</button>
+              <button type="button" class="footer-lang-btn" data-lang="fr">Français</button>
             </div>
           </div>
           <div class="footer-status-pill">
